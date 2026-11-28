@@ -20,6 +20,12 @@
       "description": "Deny WebSearch under a gateway (ANTHROPIC_BASE_URL set) and redirect to the bundled claude-search fallback, which runs a real web search through a direct Anthropic login."
     },
     {
+      "name": "bash-pipefail",
+      "source": "./bash-pipefail",
+      "strict": false,
+      "description": "Enable bash pipefail for every Bash tool command in the session via CLAUDE_ENV_FILE, so a pipeline fails if any stage fails."
+    },
+    {
       "name": "gh-actions-lock",
       "source": {
         "source": "git-subdir",

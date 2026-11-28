@@ -1,0 +1,29 @@
+{
+  "description": "Persist 'set -o pipefail' into CLAUDE_ENV_FILE on session start and after cwd changes (CwdChanged clears the file)",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/hooks/persist-pipefail.sh"],
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "CwdChanged": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/hooks/persist-pipefail.sh"],
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

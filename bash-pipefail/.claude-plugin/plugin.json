@@ -1,0 +1,4 @@
+{
+  "name": "bash-pipefail",
+  "description": "Enable bash pipefail for every Bash tool command in the session via CLAUDE_ENV_FILE, so a pipeline fails if any stage fails."
+}
